@@ -9,3 +9,7 @@ For my own sake and for the people around me, I'd prefer If people interact firs
 ^ This doesn't really apply to My Parents, Siblings, Boyfriend & Kids though (I do love you all though of course!!)
 
 I will crown people and compliment ponies, Just not all that often. Have a Nice Day/Night & Take Care! (/≧▽≦)/
+
+
+# Dandy's World dni:
+People who believe flutter can't be shipped JUST because she's Mute, SHE ISN'T A PET it's NOT weird to ship her with other characters (Obviously apart from Flyte, toodles, Coal & Pebble THAT's weird) STOP dehumanizing mute people, It's WEIRD! "Oh Oh but She's a butterfly!!" SO IS FLYTE AND YOU'RE OKAY WITH SHIPPING HIM WITH OTHER CHARACTERS??? Just say you think Mute, Non-Verbal Or Semi-Verbal People aren't human (┬┬﹏┬┬)
